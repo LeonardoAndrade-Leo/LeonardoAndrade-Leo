@@ -8,7 +8,7 @@
 
 </div>
 
-*👇 Toque no idioma / Choose a language*
+**👇 Toque no idioma / Choose a language**
 
 ---
 
@@ -17,10 +17,10 @@
 
 Estudante de Sistemas de Informação na Faculdade Impacta (conclusão em agosto de 2028), em São Paulo. Inglês fluente. Em busca de estágio em TI.
 
-*📚 Estudando:* HTML, CSS, Python e começando JavaScript
+**📚 Estudando:** HTML, CSS, Python e começando JavaScript
 
-•⁠  ⁠[Learning-HTML](https://github.com/LeonardoAndrade-Leo/Learning-HTML): exercícios de HTML5 e CSS3, da primeira página ao Flexbox
-•⁠  ⁠[Learning-Python](https://github.com/LeonardoAndrade-Leo/Learning-Python): fundamentos e orientação a objetos
+- [Learning-HTML](https://github.com/LeonardoAndrade-Leo/Learning-HTML): exercícios de HTML5 e CSS3, da primeira página ao Flexbox
+- [Learning-Python](https://github.com/LeonardoAndrade-Leo/Learning-Python): fundamentos e orientação a objetos
 
 </details>
 
@@ -29,10 +29,10 @@ Estudante de Sistemas de Informação na Faculdade Impacta (conclusão em agosto
 
 Information Systems student at Faculdade Impacta (expected August 2028), based in São Paulo. Fluent in English. Looking for an IT internship.
 
-*📚 Studying:* HTML, CSS, Python and starting JavaScript
+**📚 Studying:** HTML, CSS, Python and starting JavaScript
 
-•⁠  ⁠[Learning-HTML](https://github.com/LeonardoAndrade-Leo/Learning-HTML): HTML5 and CSS3 exercises, from the first page to Flexbox
-•⁠  ⁠[Learning-Python](https://github.com/LeonardoAndrade-Leo/Learning-Python): fundamentals and object-oriented programming
+- [Learning-HTML](https://github.com/LeonardoAndrade-Leo/Learning-HTML): HTML5 and CSS3 exercises, from the first page to Flexbox
+- [Learning-Python](https://github.com/LeonardoAndrade-Leo/Learning-Python): fundamentals and object-oriented programming
 
 </details>
 
